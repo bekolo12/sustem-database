@@ -22,7 +22,8 @@ export const COMPANY_DATA: CompanyData = {
             { name: "Micro Database", hyperlinked: true, url: "https://aistudio.google.com/apps/drive/1uavPmYOpYLGZ9FjuDW_0Ydw2X7sK4w8b?showPreview=true&showAssistant=true" },
             { name: "Vercel Database", hyperlinked: true, url: "https://vercel.com/bakers-projects-2b4704d9/fiber-dployment-s4h8/GdrZNzZg31zZjmpx2M3DewQJjNjg" },
             { name: "Real Live Data 2025", hyperlinked: true, url: "https://lookerstudio.google.com/reporting/22226179-48aa-422b-a179-6f4e63d82601" },
-            { name: "Real Live Data 2026", hyperlinked: false, url: null }
+            { name: "Real Live Data 2026", hyperlinked: false, url: null },
+            { name: "New Data", hyperlinked: true, url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTTQa72jqibVSFEfYUbFAuCkMDnBbPUFjJhO33GDogAGGMU6LmmyLL0nRHQ96J2EYmzNgNdgkc54Abw/pubhtml?gid=870130782&single=true" }
           ]
         },
         {
@@ -470,5 +471,6 @@ export const LABEL_ICONS: Record<string, string> = {
   '14/June/2026 Process of Entsar Sinak': 'fa-file-powerpoint',
   'Sinak': 'fa-file-pdf',
   'Entisar': 'fa-file-pdf',
-  'Total Next Data': 'fa-file-excel'
+  'Total Next Data': 'fa-file-excel',
+  'New Data': 'fa-file-excel'
 };
